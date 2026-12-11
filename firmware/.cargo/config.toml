@@ -1,5 +1,5 @@
 [target.'cfg(all(target_arch = "arm", target_os = "none"))']
-runner = "probe-rs run --chip stm32f103rc"
+runner = "probe-rs run --chip stm32f103rc --speed 100" # default SWD speed fails via Tag-Connect
 
 [build]
 target = "thumbv7m-none-eabi"
